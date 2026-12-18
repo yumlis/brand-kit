@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumlis/brand-kit/main/01-logos-and-wordmarks/lockup-horizontal-gold-dot-dark-bg.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yumlis/brand-kit/main/01-logos-and-wordmarks/lockup-horizontal-gold-dot-light-bg.png">
-  <img alt="Yumlis Brand Kit" src="https://raw.githubusercontent.com/yumlis/brand-kit/main/01-logos-and-wordmarks/lockup-horizontal-gold-dot-light-bg.png" width="330">
+  <source media="(prefers-color-scheme: dark)" srcset="01-logos-and-wordmarks/lockup-horizontal-gold-dot-dark-bg.png">
+  <source media="(prefers-color-scheme: light)" srcset="01-logos-and-wordmarks/lockup-horizontal-gold-dot-light-bg.png">
+  <img alt="Yumlis Brand Kit" src="01-logos-and-wordmarks/lockup-horizontal-gold-dot-light-bg.png" width="330">
 </picture>
 
 # 🎨 Yumlis — Official Brand & Creator Media Kit
