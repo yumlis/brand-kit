@@ -45,7 +45,7 @@
 
 ## 💬 Official Telegram Stickers (`EN` · `RU` · `فارسی`)
 
-Claim the live interactive pack in Telegram via **[@yumlis_bot](https://t.me/yumlis_bot)** or grab `512×512` `.webp` files in [`05-telegram-stickers/`](./05-telegram-stickers):
+Claim the live interactive pack (`+25 🍪 Crumbs` bonus in-game!) in Telegram via **[@yumlis_bot](https://t.me/yumlis_bot)** or grab `512×512` `.webp` files in [`05-telegram-stickers/`](./05-telegram-stickers):
 
 | Sticker #01 (`EN`) | Sticker #05 (`RU`) | Sticker #09 (`FA`) | Sticker #14 (`EN`) |
 | :---: | :---: | :---: | :---: |
